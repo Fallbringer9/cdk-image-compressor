@@ -16,3 +16,4 @@ cdk.out/
 .DS_Store
 .idea/
 .vscode/
+.env
