@@ -1,4 +1,4 @@
-#!/Users/emmanueloreste/Documents/cdk-image-compressor/.env/bin/python3.11
+#!/Users/emmanueloreste/Documents/cdk-image-compressor/.env/bin/python
 # -*- coding: utf-8 -*-
 import re
 import sys
